@@ -12,7 +12,7 @@ function Home() {
     >
       <div>
         <img
-          src="https://images.unsplash.com/photo-1568605114967-8130f3a36994"
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
           alt="House"
           style={{
             width: "700px",
